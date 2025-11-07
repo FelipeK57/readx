@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm publish *)",
+      "Bash(npm config *)",
+      "Bash(npm whoami *)"
+    ]
+  }
+}
